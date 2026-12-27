@@ -1,0 +1,68 @@
+[doctor] okay
+[patient] good morning
+[doctor] good morning thanks doctor doctor cooper i'm i'm you know i'm a little i'm sad to be in here but you know thanks for taking me in i appreciate it
+[patient] sure absolutely what can i help you with today
+[doctor] so you know i've been dealing with my asthma and like i tried to join sports but it's really kind of it's getting hard you know and i i i just wonder if there's something that can be done because i really do like playing water polo
+[patient] but i'm having difficulty breathing sometimes i've had to like you know stop matches and sit on the side just to kind of like catch my breath and use my inhaler so i was wondering if there was something we could do about it
+[doctor] and then like i'm kind of a little bit worried i think my mood is getting a little a little worrisome and i i wanted to explore like what my options were
+[patient] okay let's talk about the asthma first so what inhaler are you using now
+[doctor] i have an albuterol inhaler
+[patient] okay and when when you're having trouble it's usually just around sports that is it keeping you up at night
+[doctor] so i do n't really like wake up at night a lot typically like it's sports like you know if i'm doing anything like crazy aerobic or like running or anything i do notice that if any if i'm around smoke i do start coughing a little bit but most of the time it's sports
+[patient] okay and can you describe a little bit for me what happens
+[doctor] i start to yeah no so i start to feel like there is like some phlegm building up in my in my throat and i start coughing like my chest gets tight i start wheezing and i just have to sit down or else i'm gon na get like lightheaded too
+[patient] okay and then when you use your inhaler
+[doctor] mm-hmm
+[patient] does it does it alleviate the problem
+[doctor] so yeah it helps with that like phlegm feeling you know but i still i still have to sit down you know and like breathe and then the thing that i hate about that inhaler is i start getting like shaky is that supposed to be happening
+[patient] yes that is unfortunately normal and a side effect with the inhaler
+[doctor] okay
+[patient] so you use you're using two puffs of the inhaler
+[doctor] mm-hmm
+[patient] for the symptoms
+[doctor] yes
+[patient] and then you sit down and does it does it get better within about fifteen minutes or so
+[doctor] yeah yeah it does but you know i had to like step out of the the pool to make that happen i'm hoping that there is something else we can do okay have you ever taken any daily medications for your asthma an inhaler or singulair or anything like that no i i just use my inhaler whenever i have an attack
+[patient] okay so that's something we might wan na consider but how often is it happening
+[doctor] pretty much every time i do any kind of aerobic workout
+[patient] okay and outside of physical activity you're not having any problems
+[doctor] yeah there's that part where like if i'm around somebody who has been smoking a lot or is currently smoking but i usually just step away i do n't even like to be around them you know that makes sense
+[patient] alright well we will look at that tell me about the mood issues you are having
+[doctor] yeah so one of the reasons i got into like trying to get into sports is like i feel like you know you you feel a lot more energized and a lot you know happier but like lately i've just been kinda stressed out you know like i have i have like sats that i need to study for i've got like all these ap classes you know there's just it i feel like there's a lot of pressure and you know like i get it but there are times where i'm just like really down and i i do n't really know what else i can do
+[patient] okay that makes sense any any difficulty with focusing or you're having difficulty retaining information or is it more feeling sad not having motivation
+[doctor] so i think it's like a lot of sadness a lot of like you know i do n't really i kinda feel like you know i do n't really like want to do anything you know my friends will go out and i'll just be like i'd rather be at home i am really tired a lot too
+[patient] okay alright well let me let me go ahead and check you out
+[doctor] mm-hmm
+[patient] and then we can talk a little bit more
+[doctor] okay
+[patient] i'm gon na take a listen to your heart and lungs
+[doctor] mm-hmm
+[patient] and everything sounds good
+[doctor] let me take a look at your eyes
+[patient] mm-hmm and in your ears everything looks okay have you had any problems with allergies you have seasonal allergies or anything like that
+[doctor] yeah i think so yeah
+[patient] i do see just a little bit of fluid in the ears
+[doctor] mm-hmm
+[patient] and i'm gon na look in your mouth too
+[doctor] okay
+[patient] and throat looks fine no tonsils
+[doctor] mm-hmm
+[patient] lem me go ahead and have you lay back on the table and i'll take a listen to your stomach
+[doctor] okay
+[patient] everything sounds okay i'm gon na feel around just to make sure everything feels normal
+[doctor] mm-hmm
+[patient] everything feels fine and i'm gon na check reflexes and they're all normal
+[doctor] awesome
+[patient] it's really hard to do with actual patient so in terms of the asthma i think we could try a daily medication since it looks like you might be having a little bit of allergies maybe we can try some singulair
+[doctor] mm-hmm
+[patient] and start with that once you are on that daily and you can continue to use the albuterol inhaler those side effects unfortunately you're right it's it's just one of the expected side effects with an albuterol inhaler i would recommend just what you're doing just sit down for a little bit after you take it
+[doctor] and we will get you started on the singulair probably within about a month you should see a difference so i will have you come back in about six weeks and follow up and see how you're doing with that
+[patient] in terms of the mood is this new for you
+[doctor] yeah i think so like when i started this year
+[patient] and it sounds like related to school expectations and the stress with saps and all of that
+[doctor] yeah
+[patient] okay let's consider having you start seeing a therapist i think that would be a good place to start
+[doctor] mm-hmm
+[patient] and we will do some screening questionnaires and and then follow up in a couple weeks on that too
+[doctor] okay alright sounds like a plan okay
+[patient] thank you

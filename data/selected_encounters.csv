@@ -1,0 +1,21 @@
+encounter_id,aci_split,aci_subset,chief_complaint,secondary,transcript_words
+D2N001,train,virtassist,annual exam,congestive heart failure;depression;hypertension,1656
+D2N004,train,virtassist,back pain,congestive heart failure;type 2 diabetes,1546
+D2N010,train,virtassist,high blood sugar,reflux; hx CHF; right rotator cuff issue,1240
+D2N011,train,virtassist,ER follow-up for chest pain,,974
+D2N012,train,virtassist,chronic problems,depression;asthma;diabetes type 2,1203
+D2N015,train,virtassist,shortness of breath,smoking;depression;chronic back pain,1104
+D2N020,train,virtassist,abnormal labs for anemia,hx lobectomy and knee arthroplasty,933
+D2N021,train,virtscribe,hypothyroidism,weight loss; acne,3050
+D2N028,train,virtscribe,abdominal pain; diarrhea,hepatomegaly,2001
+D2N035,train,aci,Congestive heart failure,hypertension;kidney disease,1150
+D2N038,train,aci,Hepatitis C,,866
+D2N040,train,aci,headache,diabetes mellitus,1443
+D2N047,train,aci,difficulty urinating,coronary artery disease;diabetes,1410
+D2N051,train,aci,Right foot ulcer,Diabetes;Coronary artery disease,1318
+D2N058,train,aci,Hospital follow-up after an anterior STEMI,history of CAD status post prior RCA stent;hypertension;diabetes mellitus,1324
+D2N059,train,aci,asthma,mood,1225
+D2N062,train,aci,Difficulty swallowing,,980
+D2N073,valid,virtscribe,iron deficiency anemia,chilling sensation; anxiety; depression,1352
+D2N081,valid,aci,follow-up for lung cancer,pneumonitis;painful swallowing,1075
+D2N087,valid,aci,tick bite,hypertension;type 2 diabetes,1789
