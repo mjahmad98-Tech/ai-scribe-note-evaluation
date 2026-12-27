@@ -158,10 +158,10 @@ def bar_agreement(ag):
     if d.empty:
         return
     ax = d.set_index("label").kappa.plot.barh(figsize=(7, 4))
-    ax.set_xlabel("Cohen's kappa (expert vs LLM grader)")
+    ax.set_xlabel("Cohen's kappa (human reviewer vs LLM grader)")
     ax.set_ylabel("")
     ax.set_xlim(-0.2, 1)
-    ax.set_title("How well the LLM grader agrees with the expert")
+    ax.set_title("How well the LLM grader agrees with the human reviewer")
     ax.invert_yaxis()
     plt.tight_layout()
     plt.savefig(FIG / "grader_agreement.png", dpi=200)
