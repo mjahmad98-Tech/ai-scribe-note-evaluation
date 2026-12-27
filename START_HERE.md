@@ -24,14 +24,14 @@ Open Claude Code in the folder and type:
 
 You get 40 notes in `generated_notes/`. Write down the model name and date (for the report).
 
-## Step 3 — Finalize the rubric (2–3 hours) — YOUR EXPERTISE
+## Step 3 — Finalize the rubric (2–3 hours)
 Open `rubric/error_taxonomy.md`. Read 2–3 AI notes next to their transcripts, then adjust the error types, definitions and examples so they match what you actually see. Keep the codes short and stable once you start annotating.
 
-## Step 4 — Expert review (8–10 hours) — YOUR EXPERTISE
+## Step 4 — Human review (8–10 hours)
 For each of the 40 notes, compare the AI note with the transcript (use the reference note only as a guide).
 - Add one row per note to `annotation/notes_reviewed.csv` (quality 1–5).
 - Add one row per error to `annotation/errors_human.csv`: section, error code, severity 0–3, the exact AI text, the transcript evidence, and a comment.
-Open the CSVs in Excel or Google Sheets; save as CSV (UTF-8). Do this yourself — this is the expert work clients pay for. Commit to GitHub after every 10 notes.
+Open the CSVs in Excel or Google Sheets; save as CSV (UTF-8). Do this yourself. Commit to GitHub after every 10 notes.
 
 ## Step 5 — LLM grader (1 hour)
 In Claude Code: `/judge-notes`
@@ -50,5 +50,5 @@ In Claude Code: `/task-packets`. Read each packet and fix anything that doesn't 
 
 ## Rules
 - Never add real patient data. Keep `data/ATTRIBUTION.md`.
-- The expert labels in `annotation/` must be yours, not Claude's.
+- The human reviewer labels in `annotation/` must be yours, not Claude's.
 - Report honest numbers, including where the LLM grader did well.
