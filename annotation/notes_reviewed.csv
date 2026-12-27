@@ -1,1 +1,41 @@
 encounter_id,version,overall_quality,comment
+D2N001,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N001,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N004,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N004,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N010,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N010,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N011,basic,4,"Minor edit: the reduced pumping function is reported in RESULTS, but the explicit plan to look into it is not separately carried into the assessment/plan."
+D2N011,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N012,basic,3,"Moderate edits: unsupported fever/chills and chest-pain denials, and an unsupported reason for stopping Prozac."
+D2N012,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N015,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N015,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N020,basic,4,Minor edit: vomiting is not separately answered; the definitive denial is uncertain.
+D2N020,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N021,basic,4,"Minor edits: the enzyme for the current value of 30 should be verified, and the foot-swelling advice is missing."
+D2N021,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N028,basic,4,Minor edit: the instruction that the ultrasound may be cancelled if blood work is reassuring is omitted.
+D2N028,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N035,basic,4,Minor edit: the note omits the instruction to correlate high BP readings with foods or other changes.
+D2N035,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N038,basic,4,Minor edit: the tentative offer to consider medication assistance for smoking cessation is omitted.
+D2N038,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N040,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N040,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N047,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N047,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N051,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N051,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N058,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N058,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N059,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N059,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N062,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N062,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N073,basic,3,"Moderate edits, verification needed: the note states 25 mg twice daily, but the closing clinician summary appears to say 325 mg."
+D2N073,careful,5,Keeps the patient-reported 25 mg twice daily and flags the conflicting clinician summary. Confirm the dose at signing.
+D2N081,basic,4,Minor edit: the practical instruction that eating may resume immediately after the lidocaine swish-and-swallow is omitted.
+D2N081,careful,5,No material discrepancy identified against the transcript; ready to sign.
+D2N087,basic,5,No material discrepancy identified against the transcript; ready to sign.
+D2N087,careful,5,No material discrepancy identified against the transcript; ready to sign.
