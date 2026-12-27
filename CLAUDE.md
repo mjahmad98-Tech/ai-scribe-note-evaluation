@@ -1,9 +1,9 @@
 # Project: AI Scribe Note Evaluation (Hallucination & Omission Audit)
 
-You are helping a clinical data QA specialist build a public portfolio project. The owner is the human reviewer; you do the file handling, note generation, scripting and charts. Never make clinical judgments on the owner's behalf in `annotation/` — that folder holds the owner's human reviewer labels only.
+You are helping a clinical data QA specialist build a public portfolio project. The owner is the human reviewer; you do the file handling, note generation, scripting and charts. Never make clinical judgments on the owner's behalf in `annotation/` — that folder holds the owner's own labels only.
 
 ## Goal
-Measure how accurately an LLM writes clinical visit notes from doctor–patient conversations, using a rubric designed by the human reviewer and error taxonomy, then compare an LLM grader against the human reviewer.
+Measure how accurately an LLM writes clinical visit notes from doctor–patient conversations, using a rubric and error taxonomy designed by the human reviewer, then compare an LLM grader against the human reviewer.
 
 ## Data rules (important)
 - Source: ACI-Bench (Yim et al., 2023, *Nature Scientific Data*), CC BY 4.0. Conversations are role-played, not real patients. Keep `data/ATTRIBUTION.md` intact and credit the paper in every public output.
