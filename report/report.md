@@ -44,7 +44,7 @@ The human reviewer logged no omission, negation, laterality, attribution or unsu
 
 ![Severity by version](../results/figures/severity_by_version.png)
 
-### LLM grader vs expert
+### LLM grader vs human reviewer
 40 notes compared. Overall kappa 0.31. Mean absolute difference in quality score 0.3.
 
 | Error type | Notes flagged by human reviewer | Notes flagged by grader | Both | Grader recall | Kappa |

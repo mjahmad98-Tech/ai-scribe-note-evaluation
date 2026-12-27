@@ -1,4 +1,4 @@
-error_code,label,expert_flags,grader_flags,both_flag,grader_recall_vs_expert,kappa
+error_code,label,human_flags,grader_flags,both_flag,grader_recall_vs_human,kappa
 OM_CRIT,Omission (critical),0,1,0,,0.0
 OM_MINOR,Omission (minor),0,8,0,,0.0
 HALLUC,Hallucination,2,1,1,0.5,0.66

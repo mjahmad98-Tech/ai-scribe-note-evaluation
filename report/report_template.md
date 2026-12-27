@@ -13,7 +13,7 @@ Drafting outpatient visit notes from recorded doctor–patient conversations, fo
 
 ## 4. Method
 - Note generation: model, date, two prompt versions (basic, careful).
-- Expert review: error taxonomy, severity scale, review rules (rubric/error_taxonomy.md).
+- Human review: error taxonomy, severity scale, review rules (rubric/error_taxonomy.md).
 - LLM grader: same rubric; agreement measured with Cohen's kappa and recall per error type.
 
 ## 5. Results
@@ -27,11 +27,11 @@ For each: encounter, AI note text, what the conversation said, error code, sever
 
 ## 7. What the careful prompt fixed and what it did not
 
-## 8. Can an LLM grader replace expert review?
+## 8. Can an LLM grader replace human review?
 Where it agreed, where it missed errors, and recommended human-in-the-loop checkpoints.
 
 ## 9. Limitations
-Small sample (20 encounters x 2 versions), single expert reviewer, role-played conversations, one model, known speaker-tag errors in transcripts.
+Small sample (20 encounters x 2 versions), single human reviewer, role-played conversations, one model, known speaker-tag errors in transcripts.
 
 ## 10. Recommendations for teams deploying AI scribes
 Pre-deployment checks, high-risk sections to audit (medications, laterality, negation, plan), and ongoing monitoring.
