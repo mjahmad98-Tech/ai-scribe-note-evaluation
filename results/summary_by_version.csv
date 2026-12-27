@@ -1,0 +1,3 @@
+version,notes_reviewed,mean_quality_1to5,errors_total,errors_per_note,pct_notes_any_error,pct_notes_severity_2plus,pct_notes_severity_3
+basic,20,4.45,12,0.6,45.0,10.0,0.0
+careful,20,5.0,0,0.0,0.0,0.0,0.0

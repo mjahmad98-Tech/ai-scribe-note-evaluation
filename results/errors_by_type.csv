@@ -1,0 +1,21 @@
+version,error_code,label,count,pct_notes
+basic,OM_CRIT,Omission (critical),0,0.0
+basic,OM_MINOR,Omission (minor),0,0.0
+basic,HALLUC,Hallucination,4,10.0
+basic,NEGATION,Negation,0,0.0
+basic,LATERALITY,Laterality,0,0.0
+basic,MED_DOSE,Medication/dose,1,5.0
+basic,ATTRIB,Wrong attribution,0,0.0
+basic,DX_UNSUP,Unsupported diagnosis,0,0.0
+basic,PLAN,Plan error,6,30.0
+basic,OTHER,Other,1,5.0
+careful,OM_CRIT,Omission (critical),0,0.0
+careful,OM_MINOR,Omission (minor),0,0.0
+careful,HALLUC,Hallucination,0,0.0
+careful,NEGATION,Negation,0,0.0
+careful,LATERALITY,Laterality,0,0.0
+careful,MED_DOSE,Medication/dose,0,0.0
+careful,ATTRIB,Wrong attribution,0,0.0
+careful,DX_UNSUP,Unsupported diagnosis,0,0.0
+careful,PLAN,Plan error,0,0.0
+careful,OTHER,Other,0,0.0

@@ -1,0 +1,11 @@
+error_code,label,expert_flags,grader_flags,both_flag,grader_recall_vs_expert,kappa
+OM_CRIT,Omission (critical),0,1,0,,0.0
+OM_MINOR,Omission (minor),0,8,0,,0.0
+HALLUC,Hallucination,2,1,1,0.5,0.66
+NEGATION,Negation,0,0,0,,
+LATERALITY,Laterality,0,0,0,,
+MED_DOSE,Medication/dose,1,1,1,1.0,1.0
+ATTRIB,Wrong attribution,0,1,0,,0.0
+DX_UNSUP,Unsupported diagnosis,0,0,0,,
+PLAN,Plan error,6,1,1,0.17,0.25
+OTHER,Other,1,1,1,1.0,1.0

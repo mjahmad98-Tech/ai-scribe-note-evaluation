@@ -2,7 +2,7 @@
 
 **Clinical LLM evaluation of AI-generated visit notes, using an expert rubric, an error taxonomy and an LLM-as-judge comparison.**
 
-> Status: in progress. Headline results will appear here after expert review.
+> Human annotations by Mujtaba Ahmed, single reviewer. Claude was used for copy-editing and consistency checks on them.
 
 ## Why this matters
 Ambient AI scribes turn doctor–patient conversations into clinical notes, and they are the largest category of healthcare AI spending. Independent studies report omissions and hallucinations in a meaningful share of AI-drafted notes. Before these notes reach a chart or drive coding and billing, someone with clinical documentation and terminology expertise has to measure how often they are wrong, how badly, and whether automated graders can be trusted to catch it.
@@ -14,7 +14,31 @@ Ambient AI scribes turn doctor–patient conversations into clinical notes, and 
 4. Publishes graded **evaluation task packets** (conversation, AI output, gold-standard answer, rubric, scored response).
 
 ## Results
-_To be added: error rates by type, severity distribution, basic vs careful prompt, grader vs expert agreement._
+Expert review of 20 notes per prompt version:
+
+| Measure | Basic prompt | Careful prompt |
+|---|---|---|
+| Errors per note | 0.6 | 0.0 |
+| Notes with any error | 45% | 0% |
+| Notes with severity 2 or higher | 10% | 0% |
+| Notes with severity 3 | 0% | 0% |
+| Mean quality (1–5) | 4.45 | 5.0 |
+
+- **Plan errors were the most common** (30% of basic notes), followed by hallucinations (10%).
+- **The most serious errors were severity 2:** a chest-pain denial the patient never gave, and a medication dose stated as certain when the recording conflicts.
+- **The LLM grader is not a substitute for the expert:** overall Cohen's kappa 0.31, and it caught plan errors with a recall of 0.17.
+- **No errors found is not the same as error free:** one reviewer, 20 encounters.
+
+![Errors by type and prompt version](results/figures/errors_by_type.png)
+
+![LLM grader agreement with the expert](results/figures/grader_agreement.png)
+
+Full write-up: [report/report.md](report/report.md)
+
+### Limitations
+- 20 role-played encounters; single expert reviewer.
+- The LLM grader is from the same model family as the note generator (both `claude-sonnet-5-6`).
+- Few errors in total, so per-type agreement figures are unstable.
 
 ## Repository layout
 | Folder | Contents |
