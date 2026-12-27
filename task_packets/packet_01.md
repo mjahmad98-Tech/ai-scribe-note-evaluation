@@ -44,7 +44,7 @@ Joseph is a 59-year-old male who presents for routine follow-up of depression, a
 ```
 
 ## 4. Gold-standard answer
-Expert rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
+Human reviewer rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
 
 ```csv
 encounter_id,version,section,error_code,severity,ai_note_text,transcript_evidence,comment
@@ -78,4 +78,4 @@ D2N012,basic,HISTORY OF PRESENT ILLNESS,HALLUC,1,"has weaned himself off, partly
 D2N012,basic,REVIEW OF SYSTEMS,HALLUC,1,"Denies fever or chills. / Denies chest pain.","any chest pain , shortness of breath , or belly pain ? / shortness of breath . no belly pain though","Patient never explicitly denied fever, chills or chest pain."
 ```
 
-**Score: 5 / 5.** The grader found all three gold errors with the right code. It merged the two denials into one row and rated them severity 1, while the expert rated the chest-pain denial severity 2.
+**Score: 5 / 5.** The grader found all three gold errors with the right code. It merged the two denials into one row and rated them severity 1, while the human reviewer rated the chest-pain denial severity 2.

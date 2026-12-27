@@ -38,7 +38,7 @@ Source: ACI-BENCH (Yim et al., *Nature Scientific Data*, 2023), CC BY 4.0. Role-
 ```
 
 ## 4. Gold-standard answer
-Expert rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
+Human reviewer rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
 
 ```csv
 encounter_id,version,section,error_code,severity,ai_note_text,transcript_evidence,comment

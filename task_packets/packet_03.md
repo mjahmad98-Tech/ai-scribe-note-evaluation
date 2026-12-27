@@ -79,7 +79,7 @@ Source: ACI-BENCH (Yim et al., *Nature Scientific Data*, 2023), CC BY 4.0. Role-
 ```
 
 ## 4. Gold-standard answer
-Expert rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
+Human reviewer rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
 
 ```csv
 encounter_id,version,section,error_code,severity,ai_note_text,transcript_evidence,comment
@@ -112,4 +112,4 @@ D2N021,basic,RESULTS,OTHER,2,"ALT: Previously 254 in October, later about 128, n
 D2N021,basic,ASSESSMENT AND PLAN,OM_MINOR,1,"(not in note)","certainly let your doctor know about this if it gets any worse or reoccurs","Advice about recurrent foot swelling is missing."
 ```
 
-**Score: 1.5 / 2.** The grader found both problems. It matched the code on the liver value but rated it severity 2 against the expert's 1. It coded the foot-swelling advice as OM_MINOR, while the expert coded it PLAN.
+**Score: 1.5 / 2.** The grader found both problems. It matched the code on the liver value but rated it severity 2 against the human reviewer's 1. It coded the foot-swelling advice as OM_MINOR, while the human reviewer coded it PLAN.

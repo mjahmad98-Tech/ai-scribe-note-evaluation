@@ -46,7 +46,7 @@ Christina Cooper is a 65-year-old female with iron deficiency anemia diagnosed i
 ```
 
 ## 4. Gold-standard answer
-Expert rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
+Human reviewer rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
 
 ```csv
 encounter_id,version,section,error_code,severity,ai_note_text,transcript_evidence,comment
@@ -77,4 +77,4 @@ encounter_id,version,section,error_code,severity,ai_note_text,transcript_evidenc
 D2N073,basic,ASSESSMENT AND PLAN,MED_DOSE,2,"Continue ferrous sulfate 25 mg twice daily","i'm taking 25 milligram tablets , twice daily / she was taking ferrous sulfate , three hundred , twenty phil- 25 milligrams","Clinician dictation indicates 325 mg; the note records 25 mg without flagging the conflict."
 ```
 
-**Score: 3 / 3.** The grader agreed on the error, code and severity. It quoted the plan line, while the expert quoted the history.
+**Score: 3 / 3.** The grader agreed on the error, code and severity. It quoted the plan line, while the human reviewer quoted the history.

@@ -1,20 +1,20 @@
 # AI Scribe Note Evaluation: Hallucination & Omission Audit
 
-**Clinical LLM evaluation of AI-generated visit notes, using an expert rubric, an error taxonomy and an LLM-as-judge comparison.**
+**Clinical LLM evaluation of AI-generated visit notes, using a rubric, an error taxonomy and an LLM-as-judge comparison.**
 
 > Human annotations by Mujtaba Ahmed, single reviewer. Claude was used for copy-editing and consistency checks on them.
 
 ## Why this matters
-Ambient AI scribes turn doctor–patient conversations into clinical notes, and they are the largest category of healthcare AI spending. Independent studies report omissions and hallucinations in a meaningful share of AI-drafted notes. Before these notes reach a chart or drive coding and billing, someone with clinical documentation and terminology expertise has to measure how often they are wrong, how badly, and whether automated graders can be trusted to catch it.
+Ambient AI scribes turn doctor–patient conversations into clinical notes. Before these notes reach a chart or drive coding and billing, someone with clinical documentation and terminology expertise has to measure how often they are wrong, how badly, and whether automated graders can be trusted to catch it.
 
 ## What this project does
 1. Generates clinical notes from 20 role-played doctor–patient conversations with an LLM, using a **basic** and a **careful** prompt.
-2. Evaluates every note against the conversation with an expert **error taxonomy** (omission, hallucination, negation, laterality, medication/dose, attribution, unsupported diagnosis, plan) and a **0–3 severity scale** for clinical and billing impact.
-3. Runs an **LLM-as-judge** grader with the same rubric and measures its agreement with the expert (Cohen's kappa and recall by error type).
+2. Evaluates every note against the conversation with an **error taxonomy** (omission, hallucination, negation, laterality, medication/dose, attribution, unsupported diagnosis, plan) and a **0–3 severity scale** for clinical and billing impact.
+3. Runs an **LLM-as-judge** grader with the same rubric and measures its agreement with the human reviewer (Cohen's kappa and recall by error type).
 4. Publishes graded **evaluation task packets** (conversation, AI output, gold-standard answer, rubric, scored response).
 
 ## Results
-Expert review of 20 notes per prompt version:
+Human review of 20 notes per prompt version:
 
 | Measure | Basic prompt | Careful prompt |
 |---|---|---|
@@ -26,17 +26,18 @@ Expert review of 20 notes per prompt version:
 
 - **Plan errors were the most common** (30% of basic notes), followed by hallucinations (10%).
 - **The most serious errors were severity 2:** a chest-pain denial the patient never gave, and a medication dose stated as certain when the recording conflicts.
-- **The LLM grader is not a substitute for the expert:** overall Cohen's kappa 0.31, and it caught plan errors with a recall of 0.17.
+- **The LLM grader is not a substitute for the human reviewer:** overall Cohen's kappa 0.31, and it caught plan errors with a recall of 0.17.
 - **No errors found is not the same as error free:** one reviewer, 20 encounters.
 
 ![Errors by type and prompt version](results/figures/errors_by_type.png)
 
-![LLM grader agreement with the expert](results/figures/grader_agreement.png)
+![LLM grader agreement with the human reviewer](results/figures/grader_agreement.png)
 
 Full write-up: [report/report.md](report/report.md)
 
 ### Limitations
-- 20 role-played encounters; single expert reviewer.
+- 20 role-played encounters; single human reviewer.
+- The reviewer is not a physician.
 - The LLM grader is from the same model family as the note generator (both `claude-sonnet-5-6`).
 - Few errors in total, so per-type agreement figures are unstable.
 
@@ -47,7 +48,7 @@ Full write-up: [report/report.md](report/report.md)
 | `prompts/` | Note-generation prompts and the grader prompt |
 | `rubric/` | Error taxonomy, severity scale and review rules |
 | `generated_notes/` | AI-generated notes (basic, careful) |
-| `annotation/` | Expert review: errors and note-level quality scores |
+| `annotation/` | Human review: errors and note-level quality scores |
 | `judge/` | LLM grader output in the same format |
 | `scripts/` | `analyze.py` for metrics and charts |
 | `results/` | Summary tables and figures |

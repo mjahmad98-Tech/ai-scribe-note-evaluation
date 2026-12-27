@@ -41,7 +41,7 @@ Roger is a 62-year-old male seen in follow-up after an episode of chest pain.
 ```
 
 ## 4. Gold-standard answer
-Expert rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
+Human reviewer rows from `annotation/errors_human.csv` (annotator: Mujtaba Ahmed, single reviewer), copied exactly.
 
 ```csv
 encounter_id,version,section,error_code,severity,ai_note_text,transcript_evidence,comment
@@ -72,4 +72,4 @@ encounter_id,version,section,error_code,severity,ai_note_text,transcript_evidenc
 D2N011,basic,ASSESSMENT AND PLAN,OM_CRIT,2,"(not in note)","you do have a little bit of a , a low pumping function of your heart ... we'll have to look into that","Reduced pumping function appears in Results but has no assessment or follow-up in the plan."
 ```
 
-**Score: 0.5 / 1.** The grader found the same gap but coded it OM_CRIT, severity 2. The expert coded it PLAN, severity 1, noting that the catheterization and carvedilol orders are present.
+**Score: 0.5 / 1.** The grader found the same gap but coded it OM_CRIT, severity 2. The human reviewer coded it PLAN, severity 1, noting that the catheterization and carvedilol orders are present.
